@@ -7,7 +7,6 @@ Team tag: grace-mercy-it
 Budget and alert configured before traffic:
 Monthly budget: $5.00
 Alert threshold: 80 percent
-Hard cap: API key/project spending limit where provider allows it
 
 Actual run result:
 Requests completed: 100

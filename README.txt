@@ -54,5 +54,3 @@ cat billing-notes.txt
 Total real spend:
 Measured API usage cost for the live run was $0.004223 for 100 requests. The billing dashboard may round this very small amount to $0.00 or less than one cent.
 
-Note:
-Do not submit .env or __pycache__.

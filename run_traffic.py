@@ -1,4 +1,3 @@
-
 import csv
 import time
 from app import get_env_file, draft_letter
