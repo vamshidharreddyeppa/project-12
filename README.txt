@@ -27,26 +27,22 @@ README.txt
 
 How to run:
 
-1. Create env file
+1. Copy env file
 cp .env.example .env
 
-2. Put the real API key in .env
-Do not commit .env
+2. Add API key in .env
 
-3. Test without spending money
+3. Run test mode
 python3 app.py --dry-run
 python3 run_traffic.py --dry-run
 
 4. Predict cost before live run
-python3 token_cost.py --in 220 --out 120 --in-price 0.10 --out-price 0.40 --requests 100 | tee prediction-output.txt
+python3 token_cost.py --in 220 --out 120 --in-price 0.10 --out-price 0.40 --requests 100
 
-5. Check FinOps alert script against sample bill
-bash finops_alerts.sh --budget 5 --threshold 0.8 --tag-key project | tee finops-alert-output.txt
-
-6. Run live traffic only after budget and alert are configured
+5. Run real traffic
 python3 run_traffic.py
 
-7. Check outputs
+6. Check output files
 cat traffic-run.log
 cat usage-summary.txt
 cat billing-notes.txt
