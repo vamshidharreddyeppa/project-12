@@ -1,0 +1,20 @@
+Provider used: OpenAI Platform
+Model: gpt-4.1-nano
+Project tag: project12
+Environment tag: student-lab
+Team tag: grace-mercy-it
+
+Budget and alert configured before traffic:
+Monthly budget: $5.00
+Alert threshold: 80 percent
+Hard cap: API key/project spending limit where provider allows it
+
+Actual run result:
+Requests completed: 100
+Input tokens: 7860
+Output tokens: 8592
+Measured API usage cost: $0.004223
+Billing checked date: Aug 2, 2026
+
+Reconciliation note:
+The pre-run prediction was $0.0070. The measured token-based cost after the live run was $0.004223. The actual was lower because the real input and output token counts were lower than the pre-run estimate. If the OpenAI billing dashboard rounds very small values, it may show this as $0.00 or less than one cent, but the token-based usage cost from the run is $0.004223.

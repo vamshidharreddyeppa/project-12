@@ -1,0 +1,11 @@
+Project 12 usage summary
+Provider: OpenAI-compatible API
+Model: gpt-4.1-nano
+Requests attempted: 100
+Requests completed: 100
+Input tokens: 7860
+Output tokens: 8592
+Input price: $0.10 per 1M tokens
+Output price: $0.40 per 1M tokens
+Estimated API cost: $0.004223
+Dry run: False

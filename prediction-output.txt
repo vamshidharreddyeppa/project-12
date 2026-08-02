@@ -1,0 +1,4 @@
+price snapshot : $0.1/1M in, $0.4/1M out  (output is 4.0x input)
+per request    : $0.000070
+x 100 requests : $0.01
+NOTE: mid-2026 snapshot prices -- re-verify at the live console.

@@ -1,0 +1,21 @@
+Project 12 pre-run cost prediction
+Provider: OpenAI Platform
+Model: gpt-4.1-nano
+Pricing checked from official OpenAI model page on Aug 1, 2026
+Input price: $0.10 per 1M tokens
+Output price: $0.40 per 1M tokens
+
+Planned fixed run: 100 requests
+Expected input tokens/request: 220
+Expected output tokens/request: 120
+
+Input cost:
+100 x 220 = 22,000 input tokens
+22,000 / 1,000,000 x 0.10 = $0.0022
+
+Output cost:
+100 x 120 = 12,000 output tokens
+12,000 / 1,000,000 x 0.40 = $0.0048
+
+Predicted total:
+$0.0022 + $0.0048 = $0.0070

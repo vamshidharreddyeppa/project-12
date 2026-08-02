@@ -1,0 +1,110 @@
+Project 12 traffic run
+model: gpt-4.1-nano
+requests planned: 100
+dry_run: False
+
+request 1: ok, input=78, output=74
+request 2: ok, input=78, output=83
+request 3: ok, input=78, output=89
+request 4: ok, input=79, output=99
+request 5: ok, input=80, output=95
+request 6: ok, input=78, output=74
+request 7: ok, input=78, output=85
+request 8: ok, input=78, output=89
+request 9: ok, input=79, output=90
+request 10: ok, input=80, output=104
+request 11: ok, input=78, output=74
+request 12: ok, input=78, output=86
+request 13: ok, input=78, output=87
+request 14: ok, input=79, output=88
+request 15: ok, input=80, output=96
+request 16: ok, input=78, output=97
+request 17: ok, input=78, output=89
+request 18: ok, input=78, output=94
+request 19: ok, input=79, output=87
+request 20: ok, input=80, output=91
+request 21: ok, input=78, output=78
+request 22: ok, input=78, output=75
+request 23: ok, input=78, output=98
+request 24: ok, input=79, output=91
+request 25: ok, input=80, output=94
+request 26: ok, input=78, output=77
+request 27: ok, input=78, output=80
+request 28: ok, input=78, output=94
+request 29: ok, input=79, output=93
+request 30: ok, input=80, output=96
+request 31: ok, input=78, output=67
+request 32: ok, input=78, output=82
+request 33: ok, input=78, output=95
+request 34: ok, input=79, output=85
+request 35: ok, input=80, output=87
+request 36: ok, input=78, output=82
+request 37: ok, input=78, output=77
+request 38: ok, input=78, output=86
+request 39: ok, input=79, output=88
+request 40: ok, input=80, output=82
+request 41: ok, input=78, output=81
+request 42: ok, input=78, output=76
+request 43: ok, input=78, output=79
+request 44: ok, input=79, output=94
+request 45: ok, input=80, output=116
+request 46: ok, input=78, output=78
+request 47: ok, input=78, output=102
+request 48: ok, input=78, output=89
+request 49: ok, input=79, output=83
+request 50: ok, input=80, output=74
+request 51: ok, input=78, output=71
+request 52: ok, input=78, output=83
+request 53: ok, input=78, output=94
+request 54: ok, input=79, output=91
+request 55: ok, input=80, output=100
+request 56: ok, input=78, output=74
+request 57: ok, input=78, output=78
+request 58: ok, input=78, output=91
+request 59: ok, input=79, output=89
+request 60: ok, input=80, output=84
+request 61: ok, input=78, output=77
+request 62: ok, input=78, output=78
+request 63: ok, input=78, output=93
+request 64: ok, input=79, output=92
+request 65: ok, input=80, output=90
+request 66: ok, input=78, output=84
+request 67: ok, input=78, output=78
+request 68: ok, input=78, output=64
+request 69: ok, input=79, output=89
+request 70: ok, input=80, output=93
+request 71: ok, input=78, output=81
+request 72: ok, input=78, output=75
+request 73: ok, input=78, output=88
+request 74: ok, input=79, output=86
+request 75: ok, input=80, output=95
+request 76: ok, input=78, output=81
+request 77: ok, input=78, output=82
+request 78: ok, input=78, output=95
+request 79: ok, input=79, output=93
+request 80: ok, input=80, output=89
+request 81: ok, input=78, output=74
+request 82: ok, input=78, output=80
+request 83: ok, input=78, output=91
+request 84: ok, input=79, output=82
+request 85: ok, input=80, output=88
+request 86: ok, input=78, output=75
+request 87: ok, input=78, output=81
+request 88: ok, input=78, output=95
+request 89: ok, input=79, output=93
+request 90: ok, input=80, output=90
+request 91: ok, input=78, output=74
+request 92: ok, input=78, output=76
+request 93: ok, input=78, output=87
+request 94: ok, input=79, output=106
+request 95: ok, input=80, output=75
+request 96: ok, input=78, output=80
+request 97: ok, input=78, output=79
+request 98: ok, input=78, output=89
+request 99: ok, input=79, output=91
+request 100: ok, input=80, output=78
+
+completed requests: 100
+input tokens: 7860
+output tokens: 8592
+estimated cost usd: 0.004223

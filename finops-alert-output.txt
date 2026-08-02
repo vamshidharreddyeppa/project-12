@@ -1,0 +1,19 @@
+FinOps check: budget=$5  threshold=0.8  group-by=project
+--------------------------------------------------------------
+  field-triage     day=$49.50    projected=$1485.00     [ALERT]
+  >> ALERT: 'field-triage' projected $1485.00 >= 0.8 x $5 budget.
+  >> ACTION: investigate driver; verify idle != insurance before downsizing.
+  idle-test-vm     day=$96.00    projected=$2880.00     [ALERT]
+  >> ALERT: 'idle-test-vm' projected $2880.00 >= 0.8 x $5 budget.
+  >> ACTION: investigate driver; verify idle != insurance before downsizing.
+  batch-embeddings day=$16.00    projected=$480.00      [ALERT]
+  >> ALERT: 'batch-embeddings' projected $480.00 >= 0.8 x $5 budget.
+  >> ACTION: investigate driver; verify idle != insurance before downsizing.
+  donor-letters    day=$97.63    projected=$2928.90     [ALERT]
+  >> ALERT: 'donor-letters' projected $2928.90 >= 0.8 x $5 budget.
+  >> ACTION: investigate driver; verify idle != insurance before downsizing.
+  exec-summaries   day=$52.00    projected=$1560.00     [ALERT]
+  >> ALERT: 'exec-summaries' projected $1560.00 >= 0.8 x $5 budget.
+  >> ACTION: investigate driver; verify idle != insurance before downsizing.
+--------------------------------------------------------------
+Reminder: this WARNS. Pair with a HARD CAP at the provider to STOP runaway spend.

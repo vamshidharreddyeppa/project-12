@@ -1,0 +1,25 @@
+Agent Log - Project 12
+
+I used AI help for planning and typing some scripts, but I checked the logic myself before keeping the files.
+
+Task 1: Understanding the assignment
+The agent helped break the Normal tier into deploy, tag, budget, predict, run, and reconcile steps.
+Where it needed checking: It first sounded like doing Medium and Hard also, but I kept only Normal tier.
+Where I intervened: I decided to use one low-cost serverless API model and not use GPU self-hosting.
+
+Task 2: Workload script
+The agent helped write a small donor thank-you letter script using only fake donor data.
+Where it needed checking: I made sure the script does not include real PII or real API keys.
+Where I intervened: I kept .env.example only and used dry-run mode for safe testing.
+
+Task 3: Cost prediction
+The agent helped calculate predicted token cost.
+Where it needed checking: AI pricing can be wrong, so I checked the official model pricing page before writing the rate.
+Where I intervened: I used the official gpt-4.1-nano pricing and wrote the arithmetic before running traffic.
+
+Task 4: Billing notes
+The agent helped make the billing notes file.
+Where it needed checking: The actual cost cannot be guessed.
+Where I intervened: I updated the files only after the real run finished. The run completed 100 requests with 7,860 input tokens, 8,592 output tokens, and measured API usage cost of $0.004223.
+
+Signed: Vamshidhar Reddy Eppa
